@@ -2,7 +2,7 @@
 
 **Benchmarking classical machine learning, deep learning, and tabular foundation models on the Kaggle Diabetes Prediction Dataset — under a leakage-controlled protocol.**
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<github-user>/<repo-name>/blob/main/Diabetes_Kaggle100k_Classification.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samihaislam1211/CISC5800-Diabetes-Pred/blob/main/Diabetes_Kaggle100k_Classification.ipynb)
 
 Course project for **CISC 5800 Machine Learning**, Fordham University (Fall 2026).
 Author: **Samiha Islam** (si51@fordham.edu)
